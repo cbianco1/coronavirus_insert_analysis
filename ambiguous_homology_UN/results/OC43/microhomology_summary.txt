@@ -1,0 +1,4 @@
+OC43: 10800 inserts (>= 11 nt, distance >= 1, length-scaled mismatch rule); ambiguous per file: 5834
+microhomology = number of bases at the insert ends that match the genome flank (junction can slide)
+real                       n=  10800  any shift 54.0%  >=2 19.5%  >=3 6.1%  >=5 0.5%
+genome-wide random null    n= 216000  any shift 50.6%  >=2 20.0%  >=3 7.2%  >=5 0.8%

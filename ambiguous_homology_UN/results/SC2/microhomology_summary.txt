@@ -1,0 +1,4 @@
+SC2: 3769 inserts (>= 11 nt, distance >= 1, length-scaled mismatch rule); ambiguous per file: 2053
+microhomology = number of bases at the insert ends that match the genome flank (junction can slide)
+real                       n=   3769  any shift 54.5%  >=2 19.7%  >=3 5.9%  >=5 0.6%
+genome-wide random null    n=  75380  any shift 49.1%  >=2 19.1%  >=3 6.6%  >=5 0.7%

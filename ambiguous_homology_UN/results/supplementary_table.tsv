@@ -1,0 +1,19 @@
+Dataset	Measure	Group	Value	Comparison
+HCoV-OC43 WT	Inserts analysed (>=11 nt, single origin, non-tandem, mismatch rule)	all	10800	
+HCoV-OC43 WT	Ambiguous junction site	inserts	5834 (54.0%)	unambiguous 4966 (46.0%)
+HCoV-OC43 WT	Ambiguous (any shift) (% of all inserts)	real	54.0%	same inserts at random genome-wide sites: 50.6%
+HCoV-OC43 WT	>=3 nt microhomology (% of all inserts)	real	6.1%	same inserts at random genome-wide sites: 7.2%
+HCoV-OC43 WT	>=5 nt microhomology (% of all inserts)	real	0.5%	same inserts at random genome-wide sites: 0.8%
+HCoV-OC43 WT	U at the cut, at least one candidate placement (5' junction)	ambiguous (n=5739, mean 1.88 candidates)	90.7%	null (candidate window moved to random genome-wide positions): 52.9%
+HCoV-OC43 WT	U at the cut, at least one candidate placement (3' junction)	ambiguous (n=5739, mean 1.88 candidates)	95.4%	null (candidate window moved to random genome-wide positions): 53.0%
+HCoV-OC43 WT	U at the cut, at least one candidate placement (5' junction)	unambiguous (n=4874, mean 1.00 candidates)	87.6%	null (candidate window moved to random genome-wide positions): 34.5%
+HCoV-OC43 WT	U at the cut, at least one candidate placement (3' junction)	unambiguous (n=4874, mean 1.00 candidates)	89.2%	null (candidate window moved to random genome-wide positions): 34.5%
+SARS-CoV-2 WT	Inserts analysed (>=11 nt, single origin, non-tandem, mismatch rule)	all	3769	
+SARS-CoV-2 WT	Ambiguous junction site	inserts	2053 (54.5%)	unambiguous 1716 (45.5%)
+SARS-CoV-2 WT	Ambiguous (any shift) (% of all inserts)	real	54.5%	same inserts at random genome-wide sites: 49.1%
+SARS-CoV-2 WT	>=3 nt microhomology (% of all inserts)	real	5.9%	same inserts at random genome-wide sites: 6.6%
+SARS-CoV-2 WT	>=5 nt microhomology (% of all inserts)	real	0.6%	same inserts at random genome-wide sites: 0.7%
+SARS-CoV-2 WT	U at the cut, at least one candidate placement (5' junction)	ambiguous (n=2006, mean 1.84 candidates)	93.1%	null (candidate window moved to random genome-wide positions): 49.1%
+SARS-CoV-2 WT	U at the cut, at least one candidate placement (3' junction)	ambiguous (n=2006, mean 1.84 candidates)	94.3%	null (candidate window moved to random genome-wide positions): 49.1%
+SARS-CoV-2 WT	U at the cut, at least one candidate placement (5' junction)	unambiguous (n=1682, mean 1.00 candidates)	90.5%	null (candidate window moved to random genome-wide positions): 32.1%
+SARS-CoV-2 WT	U at the cut, at least one candidate placement (3' junction)	unambiguous (n=1682, mean 1.00 candidates)	88.3%	null (candidate window moved to random genome-wide positions): 32.0%

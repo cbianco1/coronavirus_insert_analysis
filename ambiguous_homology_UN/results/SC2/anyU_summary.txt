@@ -1,0 +1,12 @@
+
+SC2 AMBIGUOUS inserts (all candidate placements): n inserts=2006  mean candidates=1.84
+  any cand. T upstream of origin (5')    obs 0.931  null(genome-wide) 0.491+-0.014  p<=0.00498
+  any cand. T last insert base (3')      obs 0.943  null(genome-wide) 0.491+-0.013  p<=0.00498
+  mean frac cands T upstream (5')        obs 0.692  null(genome-wide) 0.320+-0.011  p<=0.00498
+  mean frac cands T last base (3')       obs 0.675  null(genome-wide) 0.321+-0.010  p<=0.00498
+
+SC2 UNAMBIGUOUS inserts: n inserts=1682  mean candidates=1.00
+  any cand. T upstream of origin (5')    obs 0.905  null(genome-wide) 0.321+-0.016  p<=0.00498
+  any cand. T last insert base (3')      obs 0.883  null(genome-wide) 0.320+-0.014  p<=0.00498
+  mean frac cands T upstream (5')        obs 0.905  null(genome-wide) 0.321+-0.016  p<=0.00498
+  mean frac cands T last base (3')       obs 0.883  null(genome-wide) 0.320+-0.014  p<=0.00498
